@@ -1,0 +1,33 @@
+{
+ "n": 3983,
+ "name": "Travel Money Diary",
+ "function": "financial diary of currency & travel money with timeline, milestones and monthly retrospective",
+ "palette": "#7dd3fc",
+ "layout": "orbit",
+ "port": 39830,
+ "defaults": [
+  48.0,
+  3.0,
+  6000.0,
+  5000.0
+ ],
+ "result": [
+  1000.0,
+  333.33,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"48\" width=\"92\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#7dd3fc\" stroke-width=\"7\"/><path d=\"M32 48 V64 M52 48 V64 M72 48 V64 M92 48 V64\" stroke=\"#7dd3fc\" stroke-width=\"5\"/></svg>"
+}
