@@ -1,0 +1,10 @@
+name: ara3983
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Travel Money Diary — financial diary of currency & travel money with timeline, milestones and monthly retrospective (ARA 3983, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3983:
+    main: src/main.cr
